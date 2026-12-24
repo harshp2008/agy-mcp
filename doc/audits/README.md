@@ -25,6 +25,7 @@ Personal paths and email were normalized for publication (user home directories 
 | 2026-11-02 | Part 2c — Coverage matrix: "everything has to be documented" | `Status: current` | Verified reference coverage for error codes, environment variables, MCP tools, and job fields. | [2026-11-02-part2c-coverage.md](2026-11-02-part2c-coverage.md) |
 | 2026-11-02 | Part 2d — Documentation conventions and migration plan | `Status: current` | Defined documentation conventions, style rules, automated gates, and step-by-step phased migration plan. | [2026-11-02-part2d-migration.md](2026-11-02-part2d-migration.md) |
 | 2026-11-03 | Multi-account support — progress, baseline, investigation, experiments and review | `Status: current` | Phase-by-phase record for running agy jobs across legitimate accounts with quota-aware scheduling and conversation transfer. | [2026-11-03-multi-account/README.md](2026-11-03-multi-account/README.md) |
+| 2026-12-24 | Command line and installer UX, outside review | `Status: current` | 1 broken (a mistyped `--config` is ignored), 4 confusing, 1 ugly, 4 polish; nothing fixed yet. | [ux-audit-2026-12-24.md](../../docs/ux-audit-2026-12-24.md) |
 
 ## Where Evidence Lives
 

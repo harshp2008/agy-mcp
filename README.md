@@ -166,6 +166,11 @@ The full tool list is `agy_start`, `agy_status`, `agy_wait`, `agy_result`,
 - [doc/design/spec.md](doc/design/spec.md) — normative behavior contract.
 - [doc/developing/gates.md](doc/developing/gates.md) — commands a change must
   pass.
+- [doc/reference/cli-accounts.md](doc/reference/cli-accounts.md) — the
+  `agy-mcp account` commands for running jobs across several accounts.
+- [docs/ux-audit-2026-12-24.md](docs/ux-audit-2026-12-24.md) — outside review
+  of the command line. Until fixed: a mistyped `--config` path is ignored and
+  the default settings are used.
 
 ## Contributing and security
 
