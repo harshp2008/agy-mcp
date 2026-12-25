@@ -123,6 +123,14 @@ The full tool list is `agy_start`, `agy_status`, `agy_wait`, `agy_result`,
 `agy_usage`. Exact parameters and error codes are in
 [doc/reference/mcp-tools.md](doc/reference/mcp-tools.md).
 
+## Running one job from a shell
+
+Without an MCP client, `scripts/run_job.py send|check|fetch` runs one job
+through the same server. [docs/duet-usage.md](docs/duet-usage.md) has the
+commands, agy's limits and the common failures. The default model is
+`gemini-helium-medium`; agy retires model ids, so see `agy models` if jobs
+fail with `invalid model selection`.
+
 ## Safety notes
 
 - **There is no OS sandbox in this pre-release.** `agy` runs directly on the
@@ -161,6 +169,7 @@ The full tool list is `agy_start`, `agy_status`, `agy_wait`, `agy_result`,
 ## Documentation
 
 - [doc/README.md](doc/README.md) — documentation index and reading order.
+- [docs/duet-usage.md](docs/duet-usage.md) — sending small tasks to agy from a shell.
 - [doc/using/install.md](doc/using/install.md) — installation and client setup.
 - [doc/reference/mcp-tools.md](doc/reference/mcp-tools.md) — tool contracts.
 - [doc/design/spec.md](doc/design/spec.md) — normative behavior contract.

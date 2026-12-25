@@ -4,9 +4,11 @@ Status: current
 Audience: contributors, maintainers
 
 `scripts/` holds the developer tooling used by the gates plus `watch_orphans.py`,
-a manual evidence helper. None is imported by the server; `agy-mcp` behaves
+a manual evidence helper, and `run_job.py`, which runs one job from a shell.
+None is imported by the server; `agy-mcp` behaves
 identically if the directory is absent. Two scripts have a stable 0/1/2
-contract, and none is part of the pytest suite (AGENTS rule 4).
+contract. The pytest suite runs `run_job.py` only against the fake agy (AGENTS
+rule 4).
 
 ```bash
 env -u PYTHONPATH .venv/bin/python scripts/<name>.py [flags]
@@ -18,6 +20,7 @@ env -u PYTHONPATH .venv/bin/python scripts/<name>.py [flags]
 |---|---|---|---|
 | `check_no_behavior_change.py` | `--save FILE` or `--compare FILE` (exactly one) | Reads every `src/agy_mcp/**/*.py`; writes the snapshot on `--save`. | no |
 | `gen_codemap_index.py` | `--write`, `--check`, `--stdout` | Reads the package; writes the generated block in `doc/project/code-layout.md` on `--write`. | no |
+| `run_job.py` | `send`, `check`, `fetch` ([commands](../../docs/duet-usage.md)) | Runs one job through a private server; state in `~/.local/state/agy-mcp-cli`, result in `--out`. | yes, on `send` |
 | `watch_orphans.py` | none (`PYTEST_BIN` env) | Runs pytest per test file, monitors `fake_agy`/`agy_mcp` processes; writes `docs/reports/smoke-fixes-2/orphans.txt`. | no |
 
 ## Contract-bearing scripts

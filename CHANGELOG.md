@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **`scripts/run_job.py send|check|fetch`** runs one job from a shell, for
+  callers with no MCP client. How to use it: `docs/duet-usage.md`.
 - **Fix: jobs failed at once because the default model was retired.** agy 1.5.0
   no longer accepts `gemini-3.8-flash-medium`. The default is now
   `gemini-helium-medium` and the default allowlist holds the current

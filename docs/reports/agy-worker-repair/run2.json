@@ -1,0 +1,32 @@
+{
+  "job_id": "4006e4c7-2fd0-487a-9235-62ff9b796ff9",
+  "state": "done",
+  "elapsed_seconds": 50.22,
+  "files_modified": [
+    "README.md",
+    "tests/test_scratch_readme.py"
+  ],
+  "commits_count": 1,
+  "tokens": {
+    "input_tokens": 26750,
+    "output_tokens": 4076,
+    "total_tokens": 30826,
+    "thinking_tokens": 1320,
+    "cache_read_tokens": 63894,
+    "num_turns": 1
+  },
+  "usage_cost": {
+    "five_hour_pct_points": 0.5,
+    "weekly_pct_points": 0.13,
+    "measured": true,
+    "concurrent_jobs": 1,
+    "note": "single active job; quota points attributed to this job"
+  },
+  "verify": {
+    "requested": true,
+    "ran": true,
+    "passed": true,
+    "rc": 0
+  },
+  "error": null
+}
