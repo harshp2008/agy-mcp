@@ -36,6 +36,11 @@ class ConfigError(ValueError):
     """Raised when configuration contains invalid syntax, types, or values."""
 
 
+# Model used when a caller names none. agy retires ids, and an unknown one fails
+# every job before its first turn (D118): check `agy models` when that happens.
+DEFAULT_MODEL = "gemini-helium-medium"
+
+
 @dataclass
 class Config:
     """Configuration settings for agy-mcp loaded from ~/.config/agy-mcp/config.toml."""
@@ -46,8 +51,11 @@ class Config:
     allowed_workdir_roots: list[str] = field(default_factory=list)
     model_allowlist: list[str] = field(
         default_factory=lambda: [
-            # The real CLI accepts the unqualified alias and resolves it to the
-            # high variant (masked smoke evidence); keep the explicit variants.
+            # Current `agy models` ids (agy 1.5.0, 2026-12-25).
+            *(f"gemini-helium-{effort}" for effort in ("low", "medium", "high", "xhigh")),
+            *(f"gemini-4-hydrogen-{effort}" for effort in ("low", "medium", "high", "xhigh")),
+            # Retired by agy 1.5.0, which rejects them; still listed so stored
+            # job records and existing callers keep validating (D118).
             "gemini-3.8-flash",
             "gemini-3.8-flash-low",
             "gemini-3.8-flash-medium",

@@ -14,6 +14,8 @@ def test_missing_config_returns_defaults(tmp_path: Path):
     assert cfg.max_minutes_cap == 360
     assert cfg.daily_jobs_cap == 20
     assert cfg.model_allowlist == [
+        *(f"gemini-helium-{e}" for e in ("low", "medium", "high", "xhigh")),
+        *(f"gemini-4-hydrogen-{e}" for e in ("low", "medium", "high", "xhigh")),
         "gemini-3.8-flash",
         "gemini-3.8-flash-low",
         "gemini-3.8-flash-medium",

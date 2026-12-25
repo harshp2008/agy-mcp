@@ -25,7 +25,7 @@ client shows to a model) are the canonical "when to call / next action" wording.
 <!-- BEGIN GENERATED: mcp-tools -->
 | Tool | Parameters |
 |---|---|
-| `agy_start` | `repo_path`: string (required), `prompt`: string (required), `title`: string (required), `model`: string = "gemini-3.8-flash-medium", `max_minutes`: integer = 240, `verify`: string|null = null, `checklist`: array|null = null, `verify_timeout_seconds`: integer|null = null, `account`: string|null = null, `priority`: string = "normal", `force`: boolean = false |
+| `agy_start` | `repo_path`: string (required), `prompt`: string (required), `title`: string (required), `model`: string = "gemini-helium-medium", `max_minutes`: integer = 240, `verify`: string|null = null, `checklist`: array|null = null, `verify_timeout_seconds`: integer|null = null, `account`: string|null = null, `priority`: string = "normal", `force`: boolean = false |
 | `agy_status` | `job_id`: string (required), `tail_lines`: integer = 20 |
 | `agy_wait` | `job_id`: string (required), `seconds`: integer = 30 |
 | `agy_result` | `job_id`: string (required) |

@@ -17,7 +17,7 @@
           "type": "string"
         },
         "model": {
-          "default": "gemini-3.8-flash-medium",
+          "default": "gemini-helium-medium",
           "title": "Model",
           "type": "string"
         },

@@ -270,7 +270,7 @@ The `plan`, `facts`, `agent_report` and `scratchpad` fields are wrapper-owned (D
   - `prompt`: `str` (Required, task description)
   - `repo_path`: `str` (Required, absolute path to repository root)
   - `title`: `str` (Required, short slug title)
-  - `model`: `str` = `"gemini-3.8-flash-medium"`
+  - `model`: `str` = `"gemini-helium-medium"` (D118)
   - `max_minutes`: `int` = `240` (Job wall-clock budget)
   - `verify`: `Optional[str]` = `None` (Verification command, must be in `verify_allowlist`)
   - `checklist`: `Optional[List[str]]` = `None` (Optional PLAN.md seed; at most 30 items of at most 200 characters each, sanitized to single lines. When omitted the wrapper seeds the two default steps described in section 9.)
@@ -762,7 +762,7 @@ Successful audit passes are not individually logged; only violations, state chan
 | `max_minutes_cap` | `int` | `360` | Absolute hard ceiling on cumulative job minutes. |
 | `daily_jobs_cap` | `int` | `20` | Maximum job starts allowed per calendar day. |
 | `allowed_workdir_roots`| `List[str]` | `[]` | Explicit directory allowlist for repositories (defaults to `$HOME`). |
-| `model_allowlist` | `List[str]` | `["gemini-3.8-flash", "gemini-3.8-flash-low", "gemini-3.8-flash-medium", "gemini-3.8-flash-high"]` | Permitted `agy` model identifiers. The unqualified alias is what real agy resolves to the `high` variant (D63). |
+| `model_allowlist` | `List[str]` | `gemini-helium-{low,medium,high,xhigh}`, `gemini-4-hydrogen-{low,medium,high,xhigh}`, plus the retired `gemini-3.8-flash[-low|-medium|-high]` (D118) | Permitted `agy` model identifiers. The unqualified alias is what real agy resolves to the `high` variant (D63). |
 | `verify_allowlist` | `List[str | List[str]]` | `["pytest", "ruff", "npm test", "cargo test", "go test", "node --test"]` | Permitted verification commands (strings or token lists; supports absolute interpreter commands per D53). |
 | `trust_agents_dir` | `bool` | `false` | If false, refuses execution on repos tracking `.agents/**`. |
 | `require_clean_source`| `bool` | `false` | If true, refuses execution on dirty source repositories. |

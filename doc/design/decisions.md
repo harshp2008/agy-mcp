@@ -888,9 +888,15 @@ Append-only record of architectural, security, and design decisions across agy-m
   10. Stable exit statuses: 0 success/dry run, 2 usage/validation, 3 safety refusal, 4 conflict/missing target, 5 identity/isolation, 6 config/I/O, 1 unexpected. The codes and their mapping are documented in `doc/reference/cli-accounts.md` and `doc/reference/exit-codes.md`.
 - *Tests:* `tests/test_accounts_cli.py` (happy add with injected login, non-TTY, isolation leak, wrong expected email/hygiene, idempotence, limit/duplicate, active/paused removal, hand-written byte preservation, ambiguity, delete-home safety, default removal, enable/disable, list offline/probe, untouched homes, `python -m agy_mcp` server start) and `tests/test_accounts_config_edit.py` (spans, markers, default table, backup/atomic/dry-run/concurrent change).
 
+### D118: One default model constant, tracking the current agy ids
+- *Decision:* `config.DEFAULT_MODEL` (`gemini-helium-medium`) is the only default for `agy_start`, `JobManager.start` and `Job`. The default `model_allowlist` holds the eight ids `agy models` listed on 2026-12-25 (agy 1.5.0) and keeps the four retired `gemini-3.8-flash*` ids.
+- *Why:* agy 1.5.0 rejects `gemini-3.8-flash-medium` (`invalid model selection`, 0 turns), so every job started without an explicit model failed. Helium is the family the CLI itself picks with no `--model` (at high effort); medium effort spends less of the shared quota on small tasks. Retired ids stay listed because tests and stored job records use them; agy still rejects them by name.
+- *Rule:* When agy retires ids, change the constant and the allowlist together; never write a model id as a parameter default.
+- *Tests:* `tests/test_default_model.py`.
+
 ## Sources
 
-- `src/agy_mcp/` — codebase architecture and implementations corresponding to D1–D117.
+- `src/agy_mcp/` — codebase architecture and implementations corresponding to D1–D118.
 - `tests/` — automated test suites validating architectural and security decisions.
 
 

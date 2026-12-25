@@ -21,7 +21,7 @@ import anyio
 from mcp.server.fastmcp import FastMCP
 
 from agy_mcp import __version__
-from agy_mcp.config import ConfigError, load_config
+from agy_mcp.config import DEFAULT_MODEL, ConfigError, load_config
 from agy_mcp.jobs import get_base_state_dir, get_job
 from agy_mcp.manager import JobManager
 from agy_mcp.models import StandardEnvelope, build_standard_envelope
@@ -246,7 +246,7 @@ async def agy_start(
     repo_path: str,
     prompt: str,
     title: str,
-    model: str = "gemini-3.8-flash-medium",
+    model: str = DEFAULT_MODEL,
     max_minutes: int = 240,
     verify: Optional[str] = None,
     checklist: Optional[list[str]] = None,

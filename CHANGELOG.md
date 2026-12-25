@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **Fix: jobs failed at once because the default model was retired.** agy 1.5.0
+  no longer accepts `gemini-3.8-flash-medium`. The default is now
+  `gemini-helium-medium` and the default allowlist holds the current
+  `gemini-helium-*` and `gemini-4-hydrogen-*` ids (D118).
 - **Fix: `account add` proves isolation as soon as agy asks for authentication.**
   On a fresh home real `agy -p "/usage"` prints
   `Authentication required...` and then keeps running for its own 60 s login
