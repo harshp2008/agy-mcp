@@ -1,6 +1,7 @@
 """End-to-end account selection, pinning and single-account equivalence (D102–D110)."""
 
 import json
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -223,12 +224,13 @@ def test_no_eligible_account_is_a_clear_error(tmp_path: Path) -> None:
     manager, repo, home = _manager(
         tmp_path, [{"name": "account-b", "home": str(account_b)}]
     )
-    _write_usage(home, 0.01, reset="2026-11-08T12:00:00Z")
-    _write_usage(account_b, 0.01, reset="2026-11-08T12:00:00Z")
+    reset = (datetime.now(timezone.utc) + timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    _write_usage(home, 0.01, reset=reset)
+    _write_usage(account_b, 0.01, reset=reset)
     with pytest.raises(ManagerError) as exc:
         _start(manager, repo)
     assert exc.value.code == "no_account_eligible"
-    assert "2026-11-08T12:00:00Z" in str(exc.value)
+    assert reset in str(exc.value)
 
 
 def test_policy_missing_blocks_an_explicit_account(tmp_path: Path) -> None:
