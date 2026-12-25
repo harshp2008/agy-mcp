@@ -142,7 +142,7 @@ maps a code to a documented exit status; see
 | `manager_error` | Default `ManagerError` code when no more specific code applies. | Read the message; it is the manager's own validation text. |
 | `max_minutes_over_cap` | Requested `max_minutes` exceeds `max_minutes_cap`. | Lower `max_minutes`, or raise `max_minutes_cap` (the hard ceiling is configured, default 360). |
 | `missing_prompt` | `prompt` is empty or only whitespace. | Send a non-empty prompt. |
-| `model_not_allowed` | The model is not in `model_allowlist`. | Use an allowlisted alias (for example `gemini-3.8-flash-medium`), or add the model to `model_allowlist` after deciding it is safe. |
+| `model_not_allowed` | The model is not in `model_allowlist`. | Use an allowlisted alias (for example `gemini-helium-medium`), or add the model to `model_allowlist` after deciding it is safe. |
 | `not_a_directory` | `repo_path` exists but is not a directory. | Pass a directory path. |
 | `not_a_git_repo` | The directory has no `.git` entry. | Point at a git repository, or initialise one. |
 | `path_outside_allowed_roots` | `repo_path` is outside every `allowed_workdir_roots` entry. | Choose a path under a configured root, or add the root to the allowlist. |

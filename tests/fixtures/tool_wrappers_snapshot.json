@@ -501,7 +501,7 @@
       "kwargs": {
         "checklist": null,
         "max_minutes": 240,
-        "model": "gemini-3.8-flash-medium",
+        "model": "gemini-helium-medium",
         "prompt": "do it",
         "repo_path": "/tmp/repo",
         "title": "T",
@@ -693,7 +693,7 @@
             "type": "string"
           },
           "model": {
-            "default": "gemini-3.8-flash-medium",
+            "default": "gemini-helium-medium",
             "title": "Model",
             "type": "string"
           },
@@ -866,7 +866,7 @@
     "agy_start": {
       "checklist": null,
       "max_minutes": 240,
-      "model": "gemini-3.8-flash-medium",
+      "model": "gemini-helium-medium",
       "prompt": "do it",
       "repo_path": "/tmp/repo",
       "title": "T",

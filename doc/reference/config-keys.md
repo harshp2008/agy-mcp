@@ -26,7 +26,7 @@ removed; `scripts/check_docs.py` fails until it is.
 | `max_minutes_cap` | `int` | `360` |
 | `daily_jobs_cap` | `int` | `20` |
 | `allowed_workdir_roots` | `list[str]` | `[]` |
-| `model_allowlist` | `list[str]` | `["gemini-3.8-flash", "gemini-3.8-flash-low", "gemini-3.8-flash-medium", "gemini-3.8-flash-high"]` |
+| `model_allowlist` | `list[str]` | `["gemini-helium-low", "gemini-helium-medium", "gemini-helium-high", "gemini-helium-xhigh", "gemini-4-hydrogen-low", "gemini-4-hydrogen-medium", "gemini-4-hydrogen-high", "gemini-4-hydrogen-xhigh", "gemini-3.8-flash", "gemini-3.8-flash-low", "gemini-3.8-flash-medium", "gemini-3.8-flash-high"]` |
 | `verify_allowlist` | `list[str]` | `["pytest", "ruff", "npm test", "cargo test", "go test", "node --test"]` |
 | `trust_agents_dir` | `bool` | `false` |
 | `require_clean_source` | `bool` | `false` |

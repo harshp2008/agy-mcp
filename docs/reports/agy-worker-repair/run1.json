@@ -1,0 +1,31 @@
+{
+  "job_id": "3934710a-7158-4951-96a3-8a68071f0c38",
+  "state": "done",
+  "elapsed_seconds": 51.41,
+  "files_modified": [
+    "tests/test_scratch_mask_email.py"
+  ],
+  "commits_count": 1,
+  "tokens": {
+    "input_tokens": 31968,
+    "output_tokens": 4317,
+    "total_tokens": 36285,
+    "thinking_tokens": 1426,
+    "cache_read_tokens": 82361,
+    "num_turns": 1
+  },
+  "usage_cost": {
+    "five_hour_pct_points": 0.58,
+    "weekly_pct_points": 0.14,
+    "measured": true,
+    "concurrent_jobs": 1,
+    "note": "single active job; quota points attributed to this job"
+  },
+  "verify": {
+    "requested": false,
+    "ran": false,
+    "passed": null,
+    "rc": null
+  },
+  "error": null
+}

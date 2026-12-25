@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+from agy_mcp.config import DEFAULT_MODEL
 from agy_mcp.states import JobState
 from agy_mcp.util import sanitize_absolute_paths, truncate_tail
 
@@ -242,7 +243,7 @@ class Job:
     base_commit: str
     head_commit: str = ""
     state: JobState = JobState.QUEUED
-    model: str = "gemini-3.8-flash-medium"
+    model: str = DEFAULT_MODEL
     model_resolved: Optional[str] = None
     # Multi-account pinning (D110). None means the implicit default account, so
     # a single-account job record stays byte-identical.
@@ -420,7 +421,7 @@ class Job:
             base_commit=str(data["base_commit"]),
             head_commit=str(data.get("head_commit", "")),
             state=JobState(data["state"]),
-            model=str(data.get("model", "gemini-3.8-flash-medium")),
+            model=str(data.get("model", DEFAULT_MODEL)),
             model_resolved=data.get("model_resolved"),
             account=data.get("account"),
             priority=str(data.get("priority", "normal")),

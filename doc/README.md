@@ -42,7 +42,7 @@ phases.
 | [`using/`](using/install.md) | exists | Task-oriented user guides: [install](using/install.md), configuration, troubleshooting. |
 | [`reference/`](reference/README.md) | exists | Exhaustive lookup generated or checked from the code: tools, errors, environment, config, state, logs, manifests, CLIs. |
 | [`design/`](design/architecture.md) | exists | Normative design pages and the decision archive: [spec](design/spec.md), [architecture](design/architecture.md), [modes](design/modes.md), [decisions](design/decisions.md), [multi-account design](design/multi-account.md). |
-| [`findings-and-experiments/`](findings-and-experiments/README.md) | exists | Numbered experiment pages (01–15), [findings summary](findings-and-experiments/findings-summary.md), and [evidence index](findings-and-experiments/evidence/README.md). |
+| [`findings-and-experiments/`](findings-and-experiments/README.md) | exists | Numbered experiment pages (01–17), [findings summary](findings-and-experiments/findings-summary.md), and [evidence index](findings-and-experiments/evidence/README.md). |
 | [`audits/`](audits/README.md) | exists | Dated audits of the repository, with evidence. See [audits/README.md](audits/README.md). |
 | [`project/`](project/code-layout.md) | exists | Code layout ([code-layout.md](project/code-layout.md)), orchestrator workflow ([orchestrator-workflow.md](project/orchestrator-workflow.md)), fake-agy guide ([fake-agy.md](project/fake-agy.md)), history ([history.md](project/history.md)), roadmap ([roadmap.md](project/roadmap.md)). |
 | `release-notes/` | planned | One user-facing page per version or maintenance series. `CHANGELOG.md` stays the raw log at repo root. |

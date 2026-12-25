@@ -52,7 +52,7 @@ from agy_mcp.audit import (
     take_snapshot,
 )
 from agy_mcp.cli_log import capture_cli_log_anchor
-from agy_mcp.config import Config
+from agy_mcp.config import DEFAULT_MODEL, Config
 from agy_mcp.gitops import (
     checkpoint_commit,
     get_ahead_behind,
@@ -323,7 +323,7 @@ class JobManager:
         prompt: str,
         repo_path: str,
         title: str,
-        model: str = "gemini-3.8-flash-medium",
+        model: str = DEFAULT_MODEL,
         max_minutes: int = 240,
         verify: Optional[str] = None,
         checklist: Optional[list[str]] = None,
