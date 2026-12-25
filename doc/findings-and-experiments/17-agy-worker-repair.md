@@ -45,7 +45,8 @@ Quota: one group, "Gemini Models", with a weekly limit (reset
 2026-12-25T13:05:05Z). Both logins reported identical fractions and reset times.
 
 Tests after the change: 2097 passed, 0 failed, 0 skipped
-(`pytest -q -n 4`).
+(`pytest -q -n 4`). Draft pull request: https://github.com/harshp2008/agy-mcp/pull/2; its CI (ruff and
+pytest) passed.
 
 ## Bugs
 
